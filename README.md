@@ -1,6 +1,6 @@
 # Canali TV per Kodi (Firestick)
 
-`italia.m3u` contiene 54 canali italiani gratuiti, numerati come sul
+`italia.m3u` contiene 55 canali italiani gratuiti, numerati come sul
 digitale terrestre e divisi in gruppi (Generalisti, Informazione, Cinema e serie,
 Cultura, Intrattenimento, Bambini, Sport, Musica).
 
