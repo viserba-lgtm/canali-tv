@@ -1,11 +1,11 @@
 # Canali TV per Kodi (Firestick)
 
-`italia.m3u` contiene 44 canali italiani gratuiti, numerati come sul
+`italia.m3u` contiene 54 canali italiani gratuiti, numerati come sul
 digitale terrestre e divisi in gruppi (Generalisti, Informazione, Cinema e serie,
 Cultura, Intrattenimento, Bambini, Sport, Musica).
 
 Sono solo canali in chiaro, con flussi dei canali stessi (Rai, Mediaset,
-Warner Bros. Discovery, TV2000, radio-tv) presi dall'elenco pubblico iptv-org.
+Warner Bros. Discovery, TV2000, radio-tv) presi dall'elenco pubblico Free-TV/IPTV, che contiene solo flussi ufficiali.
 Funzionano dall'Italia; alcuni (Rai, Mediaset) non vanno dall'estero.
 
 ## Come metterla su Kodi
@@ -17,13 +17,8 @@ Funzionano dall'Italia; alcuni (Rai, Mediaset) non vanno dall'estero.
    - URL playlist M3U: `https://viserba-lgtm.github.io/canali-tv/italia.m3u`
 3. Attiva l'add-on e riavvia Kodi. I canali compaiono in **TV**.
 
-## Mancano
-
-La7, TV8, SuperTennis e Radio Monte Carlo TV non hanno un flusso ufficiale
-libero affidabile: si vedono con le app La7, TV8 (Sky Go/tv8.it) e SuperTennis.
-
 ## Se un canale smette di funzionare
 
 I flussi cambiano indirizzo ogni tanto. In alternativa si può usare la lista
-completa e aggiornata da sola: `https://iptv-org.github.io/iptv/countries/it.m3u`
+completa e aggiornata da sola: `https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8`
 (molti più canali, anche locali, ma non filtrata).
