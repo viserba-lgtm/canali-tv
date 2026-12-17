@@ -1,6 +1,6 @@
 # Canali TV per Kodi (Firestick)
 
-`italia.m3u` contiene 55 canali italiani gratuiti, numerati come sul
+`italia.m3u` contiene 54 canali italiani gratuiti, numerati come sul
 digitale terrestre e divisi in gruppi (Generalisti, Informazione, Cinema e serie,
 Cultura, Intrattenimento, Bambini, Sport, Musica).
 
@@ -22,3 +22,8 @@ Funzionano dall'Italia; alcuni (Rai, Mediaset) non vanno dall'estero.
 I flussi cambiano indirizzo ogni tanto. In alternativa si può usare la lista
 completa e aggiornata da sola: `https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8`
 (molti più canali, anche locali, ma non filtrata).
+
+## Guida programmi (EPG)
+
+IPTV Simple Client → Configura → scheda **EPG** → Posizione: Percorso remoto →
+URL XMLTV: `https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz`
